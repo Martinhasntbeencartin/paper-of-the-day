@@ -834,5 +834,29 @@
         "eess.SP"
       ]
     }
+  },
+  {
+    "date": "2026-11-29",
+    "topic": "electrical-engineering",
+    "paper": {
+      "id": "2611.33797v1",
+      "title": "DriftWAM: Faster World-Action Models via Action-Aware Video Drifting",
+      "authors": [
+        "Minyang Li",
+        "Siyu Xu",
+        "Yunke Wang",
+        "Ying-Cong Chen",
+        "Chang Xu",
+        "Daochang Liu"
+      ],
+      "published": "2026-11-25",
+      "summary": "World-action models (WAMs) unify future video prediction and action generation for robotic control, but their reliance on iterative denoising incurs substantial inference costs. Distilling these models into few-step generators offers a promising route to efficient deployment, yet maintaining task performance under aggressive step reduction remains challenging. Existing methods rely on point-wise trajectory consistency distillation, which pursues high visual fidelity while leaving downstream action information unexploited in optimizing video generation, and also lacks explicit distribution-level alignment. To address this, we propose DriftWAM, a few-step WAM distillation framework that incorporates the actions induced by predicted videos into video learning. Specifically, DriftWAM integrates action-aware video drifting, which performs video distribution matching through a joint visual--action similarity kernel to steer sample evolution under the guidance of these induced actions, with action-guided video regularization, which leverages the compatible teacher--student matches identified by the joint kernel to backpropagate action-level gradients directly into the video generator. Evaluations on the RoboTwin 2.0 and LIBERO benchmarks, as well as in real-world robotic manipulation tasks, show that DriftWAM consistently outperforms prior consistency distillation methods across few-step settings at the same inference speed.",
+      "url": "http://arxiv.org/abs/2611.33797v1",
+      "pdf": "https://arxiv.org/pdf/2611.33797v1",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    }
   }
 ]
