@@ -901,5 +901,31 @@
         "cs.RO"
       ]
     }
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "electrical-engineering",
+    "paper": {
+      "id": "2611.41351v1",
+      "title": "Elucidating the Design Space of End-to-end Latent Representation Learning in World Action Models",
+      "authors": [
+        "Junming Zhao",
+        "Shi Sheng",
+        "Jiacheng You",
+        "Chenxi Li",
+        "Bowen Hu",
+        "Chengbo Yuan",
+        "Yingdong Hu",
+        "Weirui Ye",
+        "Yang Gao"
+      ],
+      "published": "2026-11-30",
+      "summary": "World-Action Models (WAMs) rely on visual latent spaces for both policy perception and future prediction. Yet most prevailing WAMs inherit frozen latents from pixel VAEs or general vision encoders, which are optimized independently of action. In this paper, we explore a direct alternative: jointly learning a WAM and its latent space representation end-to-end. We elucidate this design space from a manipulation-oriented perspective, exposing differences between embodied control and previous general visual representation learning. Through controlled studies, we derive empirical insights into shaping manipulation-relevant representations in WAM. Notably, we find that existing anti-collapse techniques are insufficient: a slow-feature shortcut in end-to-end learning impairs downstream manipulation by eroding temporal dynamics, and we introduce targeted remedies to mitigate this shortcut. We distill these findings into E2EWAM and scale it to 1.6B parameters using approximately 6,400 hours of robot and egocentric human data. E2EWAM outperforms frozen-latent WAMs under matched pretraining conditions. It achieves 84.46% success on LIBERO-Plus and 56.78% on RoboTwin 2.0 (clean-to-randomized), alongside strong real-world manipulation performance and favorable data-scaling behavior.",
+      "url": "http://arxiv.org/abs/2611.41351v1",
+      "pdf": "https://arxiv.org/pdf/2611.41351v1",
+      "categories": [
+        "cs.RO"
+      ]
+    }
   }
 ]
