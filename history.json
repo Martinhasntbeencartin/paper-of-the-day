@@ -927,5 +927,26 @@
         "cs.RO"
       ]
     }
+  },
+  {
+    "date": "2026-12-05",
+    "topic": "electrical-engineering",
+    "paper": {
+      "id": "2611.39775v1",
+      "title": "A Reach-to-Push Curriculum for Learning Non-Prehensile Loco-Manipulation Across Object Families",
+      "authors": [
+        "Ebasa Temesgen",
+        "Minghao Zou",
+        "Maria Gini",
+        "Karthik Desingh"
+      ],
+      "published": "2026-11-29",
+      "summary": "Arm-mediated pushing lets a mobile manipulator reposition large or geometrically complex objects without first acquiring a grasp. Learning this behavior is difficult because rewards based on object motion provide little guidance for establishing a useful robot-object contact. We present a hierarchical reinforcement-learning system for goal-conditioned non-prehensile pushing with a quadrupedal mobile manipulator. A high-level policy jointly commands planar base velocity and six arm-joint targets, while a frozen low-level locomotion policy stabilizes the legged base. During training, we reward the robot for moving its end effector toward a sampled point near the object. As training progresses, we adjust the rewards to emphasize pushing the object to its goal. In simulation, on 500 in-distribution test objects of each shape, the policy achieves end-of-episode success rates of 77.0% on cuboids and 90.2% on cylinders. Success requires the object to remain upright and end within the goal position and orientation. We also test on objects whose dimensions, mass, friction, and center-of-mass offsets lie beyond the training ranges. The policy transfers to unseen combinations of mass and friction whose sliding resistance remains within the training range, but transport failures rise sharply beyond this range. To test transfer beyond cuboids and cylinders, we train a separate policy on one chair using simulator-provided object properties. This policy also pushes seven unseen chairs and five table, cart, and planter meshes to goal poses. Project page: https://reach-to-push.github.io",
+      "url": "http://arxiv.org/abs/2611.39775v1",
+      "pdf": "https://arxiv.org/pdf/2611.39775v1",
+      "categories": [
+        "cs.RO"
+      ]
+    }
   }
 ]
