@@ -999,5 +999,23 @@
         "cs.RO"
       ]
     }
+  },
+  {
+    "date": "2026-12-08",
+    "topic": "electrical-engineering",
+    "paper": {
+      "id": "2611.39465v1",
+      "title": "Continual Growth of Autonomous Robots through Independent and Parallel Large-Small Model Collaboration",
+      "authors": [
+        "Hong Su"
+      ],
+      "published": "2026-11-29",
+      "summary": "Continual growth through environmental interaction is essential for autonomous robots to expand their knowledge and capabilities beyond their initial design. However, existing approaches often focus on predefined tasks or rely on large language models (LLMs) for reasoning without systematically converting thinking results into reusable interaction capabilities. This paper proposes an independent and parallel large-small model collaboration framework for continual autonomous growth. Small models continuously interact with the environment, while the large model autonomously selects thinking subjects and reasons about current experiences, historical interactions, and previous thinking processes. Through such reasoning, the robot discovers new object properties, interaction methods, and learning opportunities. The resulting hypotheses guide evidence collection, training, and validation, leading to the formation and improvement of multiple small models. These models enhance subsequent environmental interaction, thereby establishing a continual growth cycle of interaction, thinking, and learning. Previously acquired models are retained for future reuse. Simulation results show that the proposed framework improves frozen-model accuracy from 58.10% to 70.14% in changing environments and expands mastered object families from one to two, although non-LLM adaptive exploration masters three.",
+      "url": "http://arxiv.org/abs/2611.39465v1",
+      "pdf": "https://arxiv.org/pdf/2611.39465v1",
+      "categories": [
+        "cs.RO"
+      ]
+    }
   }
 ]
