@@ -1070,5 +1070,25 @@
         "cs.RO"
       ]
     }
+  },
+  {
+    "date": "2026-12-11",
+    "topic": "electrical-engineering",
+    "paper": {
+      "id": "2612.10735v1",
+      "title": "Data-Driven Model Predictive Control for Distributed Markov Jump Systems with Unknown Time-Varying Transition Probabilities",
+      "authors": [
+        "Masaki Yanai",
+        "Kenji Fujimoto",
+        "Ichiro Maruta"
+      ],
+      "published": "2026-12-07",
+      "summary": "This paper proposes a data-driven model predictive control (MPC) method for distributed Markov jump systems with unknown piecewise-constant transition probability matrices. The transition probabilities are estimated online using recent mode-transition data, and a mode-dependent state-feedback controller is designed through a linear matrix inequality (LMI) optimization problem based on the estimated uncertainty polytope. To account for a temporary mismatch between the estimated uncertainty polytope and the true transition probability matrix after switching, an average dwell time (ADT) condition is imposed to limit the average switching frequency. This condition ensures that the Lyapunov function decreases sufficiently outside the mismatch periods to compensate for its possible increase during those periods. Under this condition, the online MPC problem is proved to be probabilistically recursively feasible, and the closed-loop system is shown to be stochastically stable. A finite upper bound on the weighted cost function is also derived, and numerical examples demonstrate the effectiveness of the proposed method.",
+      "url": "http://arxiv.org/abs/2612.10735v1",
+      "pdf": "https://arxiv.org/pdf/2612.10735v1",
+      "categories": [
+        "eess.SY"
+      ]
+    }
   }
 ]
