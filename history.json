@@ -1111,5 +1111,33 @@
         "cs.RO"
       ]
     }
+  },
+  {
+    "date": "2026-12-15",
+    "topic": "electrical-engineering",
+    "paper": {
+      "id": "2612.04783v1",
+      "title": "ChipByChip- Design Study of an Adaptable Automated Sorting System",
+      "authors": [
+        "Paul Golke",
+        "Marcel Lindwedel",
+        "Maximilian Linke",
+        "Maximilian Zarna",
+        "Mohammed Fahad Ali",
+        "Dominique Briechle",
+        "Marit Briechle-Mathiszig",
+        "Tobias Geger",
+        "Imama Hafeez",
+        "Andreas Rausch"
+      ],
+      "published": "2026-12-03",
+      "summary": "Maintaining the condition of products requires, besides the proper service and an actor capable of carrying it out, the corresponding spare part. However, over the duration of years or even decades, the cost of storing spare parts can rise significantly. Companies, therefore, tend to reduce repair guarantees and spare part storage duration to a minimum. This can lead to critical bottlenecks and outages in systemically important systems and machines and, as a result, to high costs due to production and process downtime. A potential source for out-of-production components can be electronic waste streams in recycling facilities. However, nowadays such processes are human-operated and therefore costly and time-consuming. In the scope of the paper, we present a system concept for identifying and sorting high-value components by combining different technologies and show the system's application through the sorting example of integrated circuits.",
+      "url": "http://arxiv.org/abs/2612.04783v1",
+      "pdf": "https://arxiv.org/pdf/2612.04783v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    }
   }
 ]
