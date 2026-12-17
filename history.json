@@ -1164,5 +1164,26 @@
         "cs.LG"
       ]
     }
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "electrical-engineering",
+    "paper": {
+      "id": "2612.12345v1",
+      "title": "Economic Nonlinear Model Predictive Control for Vertical-Axis Wind Turbines Across Full Wind Speed Envelope",
+      "authors": [
+        "Tri Ngo",
+        "Dan Bouzolin",
+        "D. Todd Griffith",
+        "Mario A. Rotea"
+      ],
+      "published": "2026-12-08",
+      "summary": "This paper presents an Economic Nonlinear Model Predictive Control (ENMPC) framework to maximize the energy production of vertical-axis wind turbines (VAWTs). The formulation explicitly accounts for power losses and enforces constraints on rotor speed, thrust force, side-to-side force, and overturning moment. Unlike conventional controllers that rely on switching logic as a function of wind speed, the proposed ENMPC achieves seamless operation throughout the wind speed envelope using a single, unified formulation with generator-torque- only actuation. Control performance is evaluated within the high-fidelity Offshore Wind/Water ENergy Simulator (OWENS), with fully coupled aerodynamic and structural degrees of freedom enabled. OWENS uses the cOnvecting LAgrangian Filaments (OLAF) aerodynamics model. The results demonstrate consistent power maximization and robust constraint satisfaction, within acceptable tolerances, across a wide range of wind conditions with turbulence intensities prescribed according to International Electrotechnical Commission (IEC) standards.",
+      "url": "http://arxiv.org/abs/2612.12345v1",
+      "pdf": "https://arxiv.org/pdf/2612.12345v1",
+      "categories": [
+        "eess.SY"
+      ]
+    }
   }
 ]
