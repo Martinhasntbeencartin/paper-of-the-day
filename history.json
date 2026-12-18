@@ -1185,5 +1185,25 @@
         "eess.SY"
       ]
     }
+  },
+  {
+    "date": "2026-12-18",
+    "topic": "electrical-engineering",
+    "paper": {
+      "id": "2612.17571v1",
+      "title": "Compiler-Assisted Resilience for Vehicle Embedded Systems",
+      "authors": [
+        "Mohsen Salehi",
+        "Karthik Pattabiraman"
+      ],
+      "published": "2026-12-10",
+      "summary": "Robotic vehicles (RVs) are increasingly deployed in safety-critical environments, yet their C and C++ firmware remains vulnerable to memory corruption attacks. Compiler-based security techniques are well-suited to analyzing and hardening this firmware, but applying them requires compiler-compatible artifacts such as LLVM bitcode, which standard RV firmware build systems do not produce. Prior work sidesteps this by manually extracting artifacts for individual firmware components, such as the PID controller, leaving the remainder of the firmware unanalyzed. We present CARVE, a firmware-agnostic framework that automatically generates whole-firmware compiler-compatible artifacts for RV firmware without firmware modifications. CARVE resolves incompatibilities between standard compiler tooling and RV firmware build systems, and provides a unified configuration interface across firmware systems and their sub-platforms. We evaluate CARVE on seven RVs spanning both real and simulated platforms across ArduPilot and PX4. The generated artifacts cover more than 15K functions and over 93K call edges per firmware, supporting security techniques such as whole-firmware callgraph construction and control-flow instrumentation. The instrumented firmware completes all missions with no behavioral deviations, confirming that CARVE's artifacts are complete and directly applicable to compiler-based security techniques. Further, CARVE covers a known vulnerability in PX4 due to its whole-firmware analysis.",
+      "url": "http://arxiv.org/abs/2612.17571v1",
+      "pdf": "https://arxiv.org/pdf/2612.17571v1",
+      "categories": [
+        "cs.CR",
+        "cs.RO"
+      ]
+    }
   }
 ]
