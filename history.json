@@ -1231,5 +1231,24 @@
         "cs.RO"
       ]
     }
+  },
+  {
+    "date": "2026-12-20",
+    "topic": "electrical-engineering",
+    "paper": {
+      "id": "2612.12925v1",
+      "title": "Frequency Content of the Sliding Variable in Relay Sliding Mode Control with First-Order Actuator Dynamics",
+      "authors": [
+        "Devesh Upadhyay",
+        "Bradley C. Glenn"
+      ],
+      "published": "2026-12-08",
+      "summary": "Chattering limits the practical use of relay sliding mode control. Control design requires sizing actuators, placing filters, choosing the sample time and budgeting steady-state accuracy. For a sliding mode controller, each of these decisions depends on three quantities: the chatter frequency, the ripple at each point of the loop, and the mean tracking error. The same quantities are also needed to choose and size a remedy for chattering. We derive them for a relay loop that drives a first-order plant through a first-order actuator under a nonzero constant reference, and group the results by how far they can be relied on. Exact: a nonsmooth Lyapunov argument shows that the continuous-time loop has no nonconstant periodic solution; for the loop sampled with a zero-order hold, we give a closed form orbit test for any switching pattern, a decision-delay test for single-pulse patterns, the mean state in terms of the duty cycle, and, for single-pulse patterns, the line spectrum at each point of the loop. Model: replacing the sampler by a constant decision delay gives switching conditions, solved without a describing function, that capture how the period and duty cycle change together with the reference. Approximate: a two-input describing function harmonic balance and its small-bias linearization give closed-form estimates. Numerical: experiments computed without numerical integration measure the error of the model and the estimates, and show ten coexisting symmetric orbits at zero reference, single-pulse orbits over only a fifth of the reference range, and long multi-pulse patterns that dither the duty cycle elsewhere.",
+      "url": "http://arxiv.org/abs/2612.12925v1",
+      "pdf": "https://arxiv.org/pdf/2612.12925v1",
+      "categories": [
+        "eess.SY"
+      ]
+    }
   }
 ]
