@@ -1345,5 +1345,27 @@
         "cs.SE"
       ]
     }
+  },
+  {
+    "date": "2026-12-25",
+    "topic": "electrical-engineering",
+    "paper": {
+      "id": "2612.40270v1",
+      "title": "CASCO: Communication-Aware Circuit Co-Design Compiler for Zoned Neutral-Atom Architectures",
+      "authors": [
+        "Zefan Du",
+        "Panayiotis Christou",
+        "Zhiding Liang",
+        "Ying Mao"
+      ],
+      "published": "2026-12-24",
+      "summary": "Neutral-atom quantum computers (NAQCs) partition the atom array into long-lived storage zones and Rydberg-active entanglement zones. On such zoned hardware, atom transfer between zones takes ~42x longer than a Rydberg pulse, making movement the dominant compilation cost. Existing zoned compilers optimize placement and movement within the two-qubit dependency layering of the input circuit, but never move a two-qubit gate past a single-qubit operation or rewrite the circuit to expose new parallelism. This leaves cross-layer parallelism unrecoverable downstream. We present CASCO (Communication-Aware Circuit CO-design Compiler), the first NAQC compiler that treats two-qubit gates as logical communication events movable across layers of the gate dependency graph. CASCO couples a closed library of fourteen ZX-calculus rewrites over an extended native basis with a single global objective lex-prioritized on two-qubit depth $D_{2q}$, the Rydberg-stage count. The optimized circuit is then lowered through a zoned backend with multistep atom reuse and interaction-aware placement, together with a QEC frontend for surface-code syndrome rounds. Across all 71 QASMBench circuits, CASCO improves 15 with no regressions, an 11.0% geometric-mean $D_{2q}$ reduction over the in-layer floor that prior zoned compilers match. The gains concentrate on the circuit classes zoned NAQCs are built to run: CASCO eliminates every Rydberg stage on some arithmetic circuits, halves repetition-code syndrome depth, and holds surface-code atom transfers constant at 34 across rounds while input-order cost grows from 76 to 304. Head-to-head, it removes 4x more Rydberg stages than qiskit.transpile L3 (539 versus 132), and against a ZAC-style single-step-reuse baseline it cuts atom movement by up to 95.7% under a shared cost model. Cross-layer gate movement is a new optimization axis that composes with existing zoned compilers.",
+      "url": "http://arxiv.org/abs/2612.40270v1",
+      "pdf": "https://arxiv.org/pdf/2612.40270v1",
+      "categories": [
+        "quant-ph",
+        "cs.AR"
+      ]
+    }
   }
 ]
