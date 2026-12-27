@@ -1386,5 +1386,24 @@
         "eess.SY"
       ]
     }
+  },
+  {
+    "date": "2026-12-27",
+    "topic": "electrical-engineering",
+    "paper": {
+      "id": "2612.32856v1",
+      "title": "A Unified Dissipative Observer Framework for Dynamic State Estimation of Soft Continuum Robots",
+      "authors": [
+        "Tongjia Zheng",
+        "Jessica Burgner-Kahrs"
+      ],
+      "published": "2026-12-20",
+      "summary": "Soft continuum robots have infinite-dimensional states, but sensing is discrete, heterogeneous, and spatially sparse. Existing dynamic estimators often restrict measurement types and locations. We present a dissipative observer framework derived directly from full Cosserat rod dynamics. A common energy-dissipation construction accepts any available combination of pose, linear and angular velocity, strain, strain rate, force, and moment measurements at boundaries, interior points, or over distributed intervals without observer redesign. This flexibility enables systematic gain-tuning and measurement-placement studies. Wrench corrections support derivative (D) and proportional--derivative (PD) modes. We simplify PD tuning through gain scaling based on a spring--mass analogy. Numerical sweeps show that convergence time first decreases then increases with D gain across all tested correction families and locations, yielding well-defined optima. This convexity also holds for PD modes at fixed P gain. Optimal scaled D gain varies approximately linearly with P gain. Fitting this empirical relation reduces two-dimensional PD tuning to P-gain selection. Spatial sweeps of D modes show that velocity measurements favor the tip, while wrench and strain rate measurements favor the base. Toward opposite ends, external corrections require rapidly increasing gains to maintain convergence speed, risking numerical instability. Internal corrections lose convergence speed with little benefit from gain adjustment. Experiments evaluate 29 correction combinations on a tendon-driven robot under approximate calibration. Proportional correction improves accuracy under model uncertainty. Well-placed pose measurements provide the main accuracy benefit, complemented by strain sensing. All 29 combinations run 2.56--4.53 times faster than real time on average.",
+      "url": "http://arxiv.org/abs/2612.32856v1",
+      "pdf": "https://arxiv.org/pdf/2612.32856v1",
+      "categories": [
+        "cs.RO"
+      ]
+    }
   }
 ]
