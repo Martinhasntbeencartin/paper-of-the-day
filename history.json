@@ -1405,5 +1405,24 @@
         "cs.RO"
       ]
     }
+  },
+  {
+    "date": "2026-12-28",
+    "topic": "electrical-engineering",
+    "paper": {
+      "id": "2612.39901v1",
+      "title": "LiZARD: Probabilistic Implicit LiDAR Mapping with Non-Carving Distance Priors",
+      "authors": [
+        "Matthew McDermott"
+      ],
+      "published": "2026-12-23",
+      "summary": "Robust 3D mapping across structured and unstructured environments remains a critical bottleneck for autonomous systems, as existing LiDAR representations struggle to balance sharp surfaces, porous foliage, compact memory, and loop-closable scaling. We present LiZARD (Implicit LiDAR Mapping with Probabilistic Hazard Fields), pairing a coarse, non-carving unsigned distance field (UDF) with a continuous local hazard field via a multi-resolution hash grid and frozen zero-shot decoder. The UDF eliminates empty-space search and free-space hash collisions without carving thin structures, while the hazard field captures sub-voxel solid surfaces, porous multi-return foliage, and ray drop. Anchoring each submap to a mutable keyframe pose via 3D Voronoi routing prevents capacity saturation and catastrophic forgetting while enabling zero-retrain $\\mathrm{SE}(3)$ loop closure. With one unified configuration, LiZARD achieves state-of-the-art LiDAR-only reconstruction across five real-world environments and matches or outperforms multi-modal LiDAR+RGB baselines at $4.4$--$13.7\\times$ smaller maps and $11.8$--$47.0\\times$ faster training. Code: https://github.com/mcdermatt/LiZARD",
+      "url": "http://arxiv.org/abs/2612.39901v1",
+      "pdf": "https://arxiv.org/pdf/2612.39901v1",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    }
   }
 ]
