@@ -1487,5 +1487,24 @@
         "eess.SP"
       ]
     }
+  },
+  {
+    "date": "2027-01-01",
+    "topic": "electrical-engineering",
+    "paper": {
+      "id": "2612.47388v1",
+      "title": "Topological Root Isolation on Spherical Polygons for Exact Circular, Elliptical, and Oblique Cylinder Reconstruction",
+      "authors": [
+        "Tolga Özaslan"
+      ],
+      "published": "2026-12-29",
+      "summary": "Fitting cylindrical surfaces to three-dimensional point sets is a fundamental problem in computational geometry, computer-aided reverse engineering, and solid modeling. Because the unknown axis orientation introduces non-linearity into the surface constraints, existing approaches rely on iterative nonlinear optimization, high-degree polynomial solvers that obscure the underlying geometric structure and incur high computational cost, or geometric heuristics that are valid only in special cases. In this study, we formulate a unified, solely geometric and topological framework for exact minimal and multi-point reconstruction of circular, elliptical, and oblique cylinders. For a minimal five-point set, we first establish a necessary and sufficient convex hull test for silhouette admissibility, which confines all candidate cylinder axes to six interior-disjoint antipodal pairs of convex spherical polygons covering part of the unit sphere. For right circular cylinders, we further show that each feasible spherical region may contain zero, one, or multiple real cylinder solutions, which are detected and isolated through boundary contour integration (Brouwer degree) coupled with adaptive spatial partitioning. Incorporating additional points beyond the minimal set via spherical polygon intersection prunes spurious branches and monotonically contracts the feasible axis search space while always retaining the true axis. Furthermore, because silhouette convexity is invariant under invertible planar affine transformations, the convex hull admissibility criterion and multi-point spherical polygon intersection extend directly to right elliptical cylinders and, by cross-sectional geometric duality, to oblique circular and elliptical cylinders. Finally, we analyze the geometric conditioning and perturbation sensitivity of sampled point sets under slight coordinate noise.",
+      "url": "http://arxiv.org/abs/2612.47388v1",
+      "pdf": "https://arxiv.org/pdf/2612.47388v1",
+      "categories": [
+        "cs.RO",
+        "cs.CG"
+      ]
+    }
   }
 ]
